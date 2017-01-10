@@ -12,6 +12,8 @@ A Staging Area: where you'll list changes you make to the working directory
 
 A Repository: where Git permanently stores those changes as different versions of the project
 
+## Basic Git Command:
+
 Use Git commands to help keep track of changes made to a project:
 
 **git init** creates a new Git repository
