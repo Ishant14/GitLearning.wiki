@@ -1,6 +1,5 @@
 Here first we are assuming that we have already checked some code in the master branch .
 
-
 ### create new branch on the local which is copy of master branch
      $ git checkout -b new_branch
 
@@ -18,11 +17,7 @@ Here first we are assuming that we have already checked some code in the master 
       $ git checkout master
       $ git merge new_branch
 
+### Now push the local master to the remote master branch 
+      $ git push -u origin master
 
- 
-
-
-
-
-
-
+This makes our flow complete for creating new branch and merging it to the master.
