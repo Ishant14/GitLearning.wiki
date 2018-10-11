@@ -30,4 +30,5 @@ Use Git commands to help keep track of changes made to a project:
 
 
 The format of the log output is very flexible. For example to output each commit on a single line the command is 
+
 `git log --pretty=format:"%h %an %ar - %s"`
